@@ -1,6 +1,10 @@
 # TactiQ AI — Football Tactical Intelligence
 
-A working React + TypeScript analytics prototype for AQX Sports Analytics Data Bowl 4.0.
+[Open the interactive dashboard](https://tact-iq-omega.vercel.app/)
+
+Which passing lanes does a team use to move the ball forward? Select a team, filter by player and compare the left, central and right corridors on the pitch. Export the filtered passes as CSV for further analysis.
+
+Built with React and TypeScript for AQX Sports Analytics Data Bowl 4.0. The demo opens with synthetic passes. Its threat overlay uses a spatial heuristic.
 
 ## What works
 - Responsive tactical dashboard with interactive match/team selectors
